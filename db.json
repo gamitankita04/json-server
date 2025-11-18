@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "artist@gmail.com",
+      "password": "123456",
+      "name": "Ankita",
+      "bio": "Digital artist & painter",
+      "avatar": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg"
+    },
+    {
+      "id": "2",
+      "name": "ankita rajesh gamt",
+      "email": "nana@gmail.com",
+      "password": "123456",
+      "bio": "artst",
+      "avatar": "https://images.pexels.com/photos/633432/pexels-photo-633432.jpeg"
+    },
+    {
+      "id": "85c9",
+      "name": "gg",
+      "email": "gg@gmail.com",
+      "password": "123456",
+      "bio": "bjkdsklnldm",
+      "avatar": "https://images.pexels.com/photos/633432/pexels-photo-633432.jpeg"
+    },
+    {
+      "id": "edcc",
+      "name": "gg",
+      "email": "abc@gmail.com",
+      "password": "123456",
+      "bio": " jknjxz",
+      "avatar": "https://images.pexels.com/photos/633432/pexels-photo-633432.jpeg"
+    },
+    {
+      "id": "db30",
+      "name": "example",
+      "email": "exampl@gmail.com",
+      "password": "1234",
+      "bio": "users",
+      "avatar": "https://images.pexels.com/photos/889839/pexels-photo-889839.jpeg"
+    },
+    {
+      "id": "869e",
+      "name": "",
+      "email": "mmm",
+      "password": "",
+      "bio": "",
+      "avatar": ""
+    },
+    {
+      "id": "21fb",
+      "name": "ankita",
+      "email": "nan@example.com",
+      "password": "233",
+      "bio": "fhg",
+      "avatar": ""
+    }
+  ],
+  "artworks": [
+    {
+      "id": "1",
+      "userId": "1",
+      "title": "Blue Dream",
+      "image": "https://images.pexels.com/photos/1209843/pexels-photo-1209843.jpeg",
+      "isLiked": false,
+      "price": 299,
+      "likedBy": "db30",
+      "likedByName": "example"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "title": "Mountain Spirit",
+      "image": "https://images.pexels.com/photos/1568607/pexels-photo-1568607.jpeg",
+      "isLiked": false,
+      "price": 199,
+      "likedBy": "85c9",
+      "likedByName": "gg"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "title": "Abstract Art",
+      "image": "https://images.pexels.com/photos/633432/pexels-photo-633432.jpeg",
+      "isLiked": true,
+      "price": 349,
+      "likedBy": "1",
+      "likedByName": "Ankita"
+    },
+    {
+      "title": "abn",
+      "price": "676",
+      "image": "https://images.pexels.com/photos/159862/art-school-of-athens-raphael-italian-painter-fresco-159862.jpeg",
+      "userId": "edcc",
+      "id": "2733"
+    },
+    {
+      "id": "dbf5",
+      "title": "art",
+      "image": "https://images.pexels.com/photos/1109354/pexels-photo-1109354.jpeg",
+      "price": "700",
+      "userId": "edcc"
+    },
+    {
+      "id": "a421",
+      "title": "colors",
+      "image": "https://images.pexels.com/photos/2832382/pexels-photo-2832382.jpeg",
+      "price": "800",
+      "userId": "edcc"
+    },
+    {
+      "id": "f0a7",
+      "title": "art",
+      "image": "https://images.pexels.com/photos/1194420/pexels-photo-1194420.jpeg",
+      "price": "600",
+      "userId": "edcc"
+    }
+  ],
+  "cart": [
+    {
+      "id": "d374",
+      "artId": "1",
+      "userId": "1",
+      "userName": "Ankita",
+      "title": "Blue Dream",
+      "image": "https://images.pexels.com/photos/1209843/pexels-photo-1209843.jpeg",
+      "price": 299,
+      "quantity": 1
+    },
+    {
+      "id": "92f1",
+      "artId": "3",
+      "userId": "1",
+      "userName": "Ankita",
+      "title": "Abstract Art",
+      "image": "https://images.pexels.com/photos/633432/pexels-photo-633432.jpeg",
+      "price": 349,
+      "quantity": 1
+    },
+    {
+      "id": "b69f",
+      "artId": "2",
+      "userId": "85c9",
+      "userName": "gg",
+      "title": "Mountain Spirit",
+      "image": "https://images.pexels.com/photos/1568607/pexels-photo-1568607.jpeg",
+      "price": 199,
+      "quantity": 1
+    },
+    {
+      "id": "3bfc",
+      "artId": "2733",
+      "userId": "edcc",
+      "userName": "gg",
+      "title": "abn",
+      "image": "https://images.pexels.com/photos/159862/art-school-of-athens-raphael-italian-painter-fresco-159862.jpeg",
+      "price": "676",
+      "quantity": 1
+    }
+  ]
+}
